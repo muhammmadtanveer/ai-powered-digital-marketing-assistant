@@ -4,6 +4,11 @@ Final-year project (BS Information Technology, Shaheed Benazir Bhutto University
 
 A web application that helps small businesses plan campaigns, generate marketing content with a local LLM, view campaign analytics, and get ML-based campaign performance predictions and recommendations.
 
+## Demo
+
+![Demo](docs/demo.svg)
+*Dashboard walkthrough and ML campaign success prediction (demo data).*
+
 ## Screenshots
 
 ![Landing page](docs/screenshots/landing.svg)
