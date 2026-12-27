@@ -4,6 +4,26 @@ Final-year project (BS Information Technology, Shaheed Benazir Bhutto University
 
 A web application that helps small businesses plan campaigns, generate marketing content with a local LLM, view campaign analytics, and get ML-based campaign performance predictions and recommendations.
 
+## Screenshots
+
+![Landing page](docs/screenshots/landing.svg)
+*Landing page — product overview and entry point.*
+
+![Dashboard](docs/screenshots/dashboard.svg)
+*Marketing dashboard — campaign totals, spend and status at a glance (demo data).*
+
+![Create campaign](docs/screenshots/create-campaign.svg)
+*Create campaign — campaign information and strategy form.*
+
+![Campaign analytics](docs/screenshots/analytics.svg)
+*Campaign analytics — engagement metrics with an AI analytics insight (demo data).*
+
+![Campaign success prediction](docs/screenshots/prediction.svg)
+*Campaign success prediction — ML probability estimate from campaign details.*
+
+![Campaign performance](docs/screenshots/performance.svg)
+*Campaign performance and predicted success probability (demo data).*
+
 ## Stack
 
 - **Backend:** FastAPI (Python), SQLAlchemy, PostgreSQL
